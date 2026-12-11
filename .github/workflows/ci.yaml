@@ -19,9 +19,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-go@v5
-        with:
-          cache-dependency-path: steampipe-plugins/*/go.sum
 
       - name: Install Steampipe
         run: |
